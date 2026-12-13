@@ -3,10 +3,9 @@
  * @return {string}
  */
 var replaceDigits = function(s) {
-    let ans = '';
-    for(let i=0;i<s.length;i++) {
-        let charCode =s[i].charCodeAt(0);
-        if(charCode<97) {
+    let ans = s[0];
+    for(let i=1;i<s.length;i++) {
+        if(i%2!=0) {
             ans += String.fromCharCode(s[i-1].charCodeAt(0)+Number(s[i]));
         } else {
             ans +=s[i];
