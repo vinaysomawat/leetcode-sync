@@ -14,8 +14,6 @@ var toggleLightBulbs = function(bulbs) {
         if(obj[key]%2!=0) arr.push(Number(key));
     }
 
-    console.log(arr);
-
     arr.sort((a,b) => a-b);
 
     return arr;
